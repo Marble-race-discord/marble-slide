@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Luni's Marble Slide</title><link rel="stylesheet" href="style.css"></head><body>
+<main><canvas id="c"></canvas>
+<div id="hud"><b id="big">0</b> coins</div>
+<button id="hide">Hide menu</button></main>
+<aside>
+<h1>Luni's Marble Slide</h1>
+<nav class="tabs"><button id="fm">AFK farm</button><button id="rc">Race</button><button id="sb">Sandbox</button></nav>
+<p id="note" role="status"></p>
+
+<section id="farm">
+<div class="card bank"><b id="coins">0</b><span id="rate"></span></div>
+<div id="upgrades"></div>
+<button id="prestige" class="wide"></button>
+<h2>Leaderboard</h2>
+<div class="tabs"><button id="by-total" class="on">Total earned</button><button id="by-rate">Income</button></div>
+<ol id="board"></ol>
+</section>
+
+<section id="race">
+<div id="hostbox" class="card"><label>Bots<input type="range" id="bots" min="0" max="20" value="4"></label>
+<label class="row">I race too<input type="checkbox" id="hostplays" checked></label><button id="go" class="wide primary">Start race</button></div>
+<p id="wait">Waiting for the host to start a race.</p>
+<p id="who"></p><p id="count"></p><ol id="res"></ol>
+</section>
+
+<section id="sand">
+<p>Tap to drop a marble. Drag to look around. Shift and scroll to zoom.</p>
+<div class="grid"><button id="many">Drop 25</button><button id="boom">Explode</button><button id="clr">Clear marbles</button><button id="unwall">Clear walls</button></div>
+<label class="row">Draw walls<input type="checkbox" id="draw"></label>
+<label class="row">My picture on new marbles<input type="checkbox" id="usepic" checked></label>
+<label>Size<input type="range" id="size" min="6" max="34" value="14"></label>
+<label>Size variety<input type="range" id="vary" min="0" max="100" value="20"></label>
+<label>Time speed<input type="range" id="speed" min="10" max="200" value="100"></label>
+<label>Gravity<input type="range" id="grav" min="50" max="2000" value="800"></label>
+<label>Bounciness<input type="range" id="bounce" min="0" max="95" value="40"></label>
+<label>Air drag<input type="range" id="drag" min="0" max="200" value="5"></label>
+</section>
+
+<button id="nt" class="wide">New track</button>
+<details><summary>Settings</summary>
+<label>Camera (keys 1 to 0)<select id="cam"></select></label>
+<label>Theme<select id="theme"></select></label>
+<label class="row">Minimap<input type="checkbox" id="map" checked></label>
+<label>Track length<input type="range" id="len" min="5" max="40" value="14"></label>
+<label>Your marble picture<input type="file" id="img" accept="image/*"></label>
+</details>
+</aside>
+<script type="module" src="main.js"></script>
+</body></html>

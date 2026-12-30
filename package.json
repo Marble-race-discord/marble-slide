@@ -1,0 +1,4 @@
+{"name":"marble-slide","private":true,"type":"module",
+"scripts":{"build":"esbuild client/main.js --bundle --format=esm --minify --outfile=public/main.js","dev":"wrangler dev","deploy":"wrangler deploy","test":"node test/farm.test.js && node test/sim.test.js"},
+"dependencies":{"@discord/embedded-app-sdk":"^2"},
+"devDependencies":{"esbuild":"^0.25.0","wrangler":"^4"}}
